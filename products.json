@@ -1,9 +1,92 @@
 {
-  "budget": {"name": "2027 Budget Planner", "url": "https://kitinsight.gumroad.com/l/2027-budget-planner", "board": "budget", "color": "#A3164F", "accent": "#FFB3CF", "line": "The 2027 Budget Planner is a printable PDF (A4 and US Letter) with 12 monthly budget pages, expense trackers, a bill tracker, savings trackers and a debt payoff tracker.", "tags": "#budgetplanner #moneytips #savingmoney"},
-  "goals": {"name": "2027 Goals and Habit Planner", "url": "https://kitinsight.gumroad.com/l/2027-goals-planner", "board": "goals", "color": "#0B5F57", "accent": "#7FE3D4", "line": "The 2027 Goals and Habit Planner is a 44-page printable (A4 and US Letter) with goal action plans, monthly plans and 12 habit trackers, plus a Google Sheets and Excel habit tracker.", "tags": "#goalsetting #habittracker #2027planner"},
-  "bundle": {"name": "2027 New Year Bundle", "url": "https://kitinsight.gumroad.com/l/2027-new-year-bundle", "board": "goals", "color": "#1D1650", "accent": "#B9AEFF", "line": "The 2027 New Year Bundle has two printable planners together: the 2027 Budget Planner and the 2027 Goals and Habit Planner (A4 and US Letter).", "tags": "#newyeargoals #2027planner #budgetplanner"},
-  "prompts": {"name": "The AI Business Assistant: 200 Prompts", "url": "https://kitinsight.gumroad.com/l/ai-business-prompts", "board": "prompts", "color": "#4527B8", "accent": "#CBBEFF", "line": "The AI Business Assistant has 200 copy-and-paste prompts for small businesses in 10 sections, as a PDF and a TXT file. It works with ChatGPT, Claude and Gemini.", "tags": "#aiprompts #chatgptprompts #smallbusinesstips"},
-  "calendar": {"name": "90-Day Social Media Content Calendar", "url": "https://kitinsight.gumroad.com/l/content-calendar", "board": "social", "color": "#A83A08", "accent": "#FFD0A8", "line": "The 90-Day Social Media Content Calendar gives you 91 post ideas, 50 hooks and 20 calls to action, as a PDF and a CSV for Google Sheets.", "tags": "#contentcalendar #socialmediatips #contentideas"},
-  "freelance": {"name": "Freelancer Client Kit", "url": "https://kitinsight.gumroad.com/l/freelancer-client-kit", "board": "freelance", "color": "#0A5A66", "accent": "#92E3EE", "line": "The Freelancer Client Kit has editable proposal, quote, invoice and project brief templates, 20 client emails, a contract checklist and a rate calculator (Word, PDF and Excel).", "tags": "#freelancetips #freelancer #freelancebusiness"},
-  "hustle": {"name": "Side Hustle HQ", "url": "https://kitinsight.gumroad.com/l/side-hustle-hq", "board": "freelance", "color": "#1B6B34", "accent": "#A5EBB8", "line": "Side Hustle HQ is a Google Sheets and Excel tracker for income, expenses, tasks and goals, with a dashboard that updates by itself.", "tags": "#sidehustle #incometracker #googlesheets"}
+  "budget": {
+    "name": "2027 Budget Planner",
+    "url": "https://kitinsight.gumroad.com/l/2027-budget-planner",
+    "board": "budget",
+    "color": "#A3164F",
+    "accent": "#FFB3CF",
+    "line": "The 2027 Budget Planner is a printable PDF (A4 and US Letter) with 12 monthly budget pages, expense trackers, a bill tracker, savings trackers and a debt payoff tracker.",
+    "tags": "#budgetplanner #moneytips #savingmoney"
+  },
+  "goals": {
+    "name": "2027 Goals and Habit Planner",
+    "url": "https://kitinsight.gumroad.com/l/2027-goals-planner",
+    "board": "goals",
+    "color": "#0B5F57",
+    "accent": "#7FE3D4",
+    "line": "The 2027 Goals and Habit Planner is a 44-page printable (A4 and US Letter) with goal action plans, monthly plans and 12 habit trackers, plus a Google Sheets and Excel habit tracker.",
+    "tags": "#goalsetting #habittracker #2027planner"
+  },
+  "bundle": {
+    "name": "2027 New Year Bundle",
+    "url": "https://kitinsight.gumroad.com/l/2027-new-year-bundle",
+    "board": "goals",
+    "color": "#1D1650",
+    "accent": "#B9AEFF",
+    "line": "The 2027 New Year Bundle has two printable planners together: the 2027 Budget Planner and the 2027 Goals and Habit Planner (A4 and US Letter).",
+    "tags": "#newyeargoals #2027planner #budgetplanner"
+  },
+  "prompts": {
+    "name": "The AI Business Assistant: 200 Prompts",
+    "url": "https://kitinsight.gumroad.com/l/ai-business-prompts",
+    "board": "prompts",
+    "color": "#4527B8",
+    "accent": "#CBBEFF",
+    "line": "The AI Business Assistant has 200 copy-and-paste prompts for small businesses in 10 sections, as a PDF and a TXT file. It works with ChatGPT, Claude and Gemini.",
+    "tags": "#aiprompts #chatgptprompts #smallbusinesstips"
+  },
+  "calendar": {
+    "name": "90-Day Social Media Content Calendar",
+    "url": "https://kitinsight.gumroad.com/l/content-calendar",
+    "board": "social",
+    "color": "#A83A08",
+    "accent": "#FFD0A8",
+    "line": "The 90-Day Social Media Content Calendar gives you 91 post ideas, 50 hooks and 20 calls to action, as a PDF and a CSV for Google Sheets.",
+    "tags": "#contentcalendar #socialmediatips #contentideas"
+  },
+  "freelance": {
+    "name": "Freelancer Client Kit",
+    "url": "https://kitinsight.gumroad.com/l/freelancer-client-kit",
+    "board": "freelance",
+    "color": "#0A5A66",
+    "accent": "#92E3EE",
+    "line": "The Freelancer Client Kit has editable proposal, quote, invoice and project brief templates, 20 client emails, a contract checklist and a rate calculator (Word, PDF and Excel).",
+    "tags": "#freelancetips #freelancer #freelancebusiness"
+  },
+  "hustle": {
+    "name": "Side Hustle HQ",
+    "url": "https://kitinsight.gumroad.com/l/side-hustle-hq",
+    "board": "freelance",
+    "color": "#1B6B34",
+    "accent": "#A5EBB8",
+    "line": "Side Hustle HQ is a Google Sheets and Excel tracker for income, expenses, tasks and goals, with a dashboard that updates by itself.",
+    "tags": "#sidehustle #incometracker #googlesheets"
+  },
+  "meals": {
+    "name": "Weekly Meal Planner and Grocery List",
+    "url": "https://kitinsight.gumroad.com/l/weekly-meal-planner",
+    "board": "home",
+    "color": "#7A3E00",
+    "accent": "#FFD58A",
+    "line": "The Weekly Meal Planner is a 14-page printable (A4 and US Letter) with a weekly planner, a grocery list sorted by shop section and four ready weeks with 28 dinner ideas.",
+    "tags": "#mealplanner #grocerylist #mealplanning"
+  },
+  "cleaning": {
+    "name": "Home Cleaning Schedule",
+    "url": "https://kitinsight.gumroad.com/l/home-cleaning-schedule",
+    "board": "home",
+    "color": "#0F4C81",
+    "accent": "#A9D6FF",
+    "line": "The Home Cleaning Schedule is a 15-page printable (A4 and US Letter) with a 15-minute daily reset, a weekly schedule, room checklists and monthly and yearly job lists.",
+    "tags": "#cleaningschedule #cleaningchecklist #homeorganization"
+  },
+  "chores": {
+    "name": "Kids Chore Chart",
+    "url": "https://kitinsight.gumroad.com/l/kids-chore-chart",
+    "board": "home",
+    "color": "#8A2466",
+    "accent": "#FFC1E3",
+    "line": "The Kids Chore Chart is a 14-page printable (A4 and US Letter) with weekly chore charts for ages 4 to 13, job ideas by age, a reward chart and reward coupons.",
+    "tags": "#chorechart #kidsprintables #rewardchart"
+  }
 }

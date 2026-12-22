@@ -79,6 +79,53 @@
   ]
  },
  {
+  "date": "2026-12-22",
+  "slug": "meal-planning-for-beginners-in-20-minutes",
+  "product": "meals",
+  "badge": "Meal planning",
+  "title": "Meal planning for beginners in 20 minutes",
+  "intro": "One short plan answers \"what is for dinner?\" for the whole week.",
+  "points": [
+   "Look in the fridge and cupboards first",
+   "Choose 5 dinners you already know how to cook",
+   "Leave 2 evenings for leftovers",
+   "Write what you need by shop section",
+   "Shop once, with the list",
+   "Put the plan on the fridge"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "the-15-minute-daily-reset-for-a-tidy-home",
+  "product": "cleaning",
+  "badge": "Every day",
+  "title": "The 15-minute daily reset for a tidy home",
+  "intro": "Do a little every evening, so the weekend is not for cleaning.",
+  "points": [
+   "3 min: put things back in their place",
+   "4 min: wash or load the dishes",
+   "3 min: wipe the kitchen counters",
+   "3 min: sweep the busiest floor",
+   "2 min: take out the trash"
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "slug": "easy-chores-for-kids-by-age",
+  "product": "chores",
+  "badge": "By age",
+  "title": "Easy chores for kids by age",
+  "intro": "Start small, show how it is done, and say thank you. You know best what your child is ready for.",
+  "points": [
+   "Ages 4 to 5: put toys away",
+   "Ages 4 to 5: put clothes in the basket",
+   "Ages 6 to 7: set the table",
+   "Ages 6 to 7: water the plants",
+   "Ages 8 to 10: make the bed and pack the school bag",
+   "Ages 11 to 13: fold laundry and take out the trash"
+  ]
+ },
+ {
   "date": "2026-12-23",
   "slug": "how-to-choose-one-word-for-your-year",
   "product": "goals",
@@ -94,7 +141,7 @@
   ]
  },
  {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "slug": "sinking-funds-plan-for-big-costs-before-they-come",
   "product": "budget",
   "badge": "Beginner guide",
@@ -109,7 +156,7 @@
   ]
  },
  {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "slug": "habit-stacking-add-a-new-habit-to-an-old-one",
   "product": "goals",
   "badge": "Simple method",
@@ -139,7 +186,7 @@
   ]
  },
  {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "ai-prompt-for-product-descriptions-that-sell",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -154,7 +201,7 @@
   ]
  },
  {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "6-easy-ways-to-spend-less-on-groceries",
   "product": "budget",
   "badge": "Food budget",
@@ -185,7 +232,7 @@
   ]
  },
  {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "slug": "the-10-minute-sunday-review",
   "product": "goals",
   "badge": "Weekly habit",
@@ -200,7 +247,7 @@
   ]
  },
  {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "slug": "payment-terms-every-freelancer-should-write-down",
   "product": "freelance",
   "badge": "Get paid",
@@ -231,7 +278,7 @@
   ]
  },
  {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "slug": "debt-snowball-or-avalanche-pick-your-method",
   "product": "budget",
   "badge": "Debt plan",
@@ -247,7 +294,7 @@
   ]
  },
  {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "slug": "ai-prompt-to-answer-customer-questions-faster",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -277,7 +324,7 @@
   ]
  },
  {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slug": "too-tired-for-your-habit-do-the-2-minute-version",
   "product": "goals",
   "badge": "2-minute rule",
@@ -292,7 +339,7 @@
   ]
  },
  {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slug": "4-content-pillars-so-you-never-run-out-of-ideas",
   "product": "calendar",
   "badge": "Content plan",
@@ -323,7 +370,7 @@
   ]
  },
  {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "slug": "new-client-do-these-5-things-before-you-start-work",
   "product": "freelance",
   "badge": "5 steps",
@@ -338,7 +385,7 @@
   ]
  },
  {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "slug": "turn-one-big-goal-into-4-small-quarters",
   "product": "goals",
   "badge": "Simple plan",
@@ -368,7 +415,7 @@
   ]
  },
  {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "slug": "6-small-costs-that-eat-your-side-hustle-profit",
   "product": "hustle",
   "badge": "Hidden costs",
@@ -384,7 +431,7 @@
   ]
  },
  {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "slug": "never-miss-a-bill-again-a-simple-system",
   "product": "budget",
   "badge": "Bill system",
@@ -417,7 +464,7 @@
   ]
  },
  {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slug": "10-questions-for-a-better-year",
   "product": "goals",
   "badge": "Reflection",
@@ -437,7 +484,7 @@
   ]
  },
  {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slug": "how-to-say-no-to-extra-free-work",
   "product": "freelance",
   "badge": "Polite reply",
@@ -468,7 +515,7 @@
   ]
  },
  {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slug": "ai-prompt-to-write-a-short-sales-email",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -483,7 +530,7 @@
   ]
  },
  {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slug": "a-simple-morning-routine-in-20-minutes",
   "product": "goals",
   "badge": "Morning",
@@ -513,7 +560,7 @@
   ]
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slug": "pay-yourself-first-the-easiest-saving-habit",
   "product": "budget",
   "badge": "Pay yourself",
@@ -528,7 +575,7 @@
   ]
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slug": "turn-1-post-into-5-posts",
   "product": "calendar",
   "badge": "Reuse it",
@@ -561,7 +608,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slug": "missed-your-habits-for-a-week-restart-like-this",
   "product": "goals",
   "badge": "Restart",
@@ -577,7 +624,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slug": "small-savings-challenge-for-beginners",
   "product": "budget",
   "badge": "10 weeks",
@@ -608,7 +655,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "slug": "set-side-hustle-goals-you-can-really-check",
   "product": "hustle",
   "badge": "Monthly goals",
@@ -623,7 +670,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "slug": "how-often-should-a-small-business-post",
   "product": "calendar",
   "badge": "Rhythm",
