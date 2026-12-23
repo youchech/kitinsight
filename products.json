@@ -88,5 +88,32 @@
     "accent": "#FFC1E3",
     "line": "The Kids Chore Chart is a 14-page printable (A4 and US Letter) with weekly chore charts for ages 4 to 13, job ideas by age, a reward chart and reward coupons.",
     "tags": "#chorechart #kidsprintables #rewardchart"
+  },
+  "jobs": {
+    "name": "Job Search Planner",
+    "url": "https://kitinsight.gumroad.com/l/job-search-planner",
+    "board": "freelance",
+    "color": "#1F3A5F",
+    "accent": "#FFD479",
+    "line": "The Job Search Planner is a 15-page printable (A4 and US Letter) with a 4-week job search plan, an application tracker, 9 message examples and 20 interview questions with tips.",
+    "tags": "#jobsearch #interviewtips #resumetips"
+  },
+  "travel": {
+    "name": "Travel Planner and Packing Lists",
+    "url": "https://kitinsight.gumroad.com/l/travel-planner",
+    "board": "home",
+    "color": "#0A5C5C",
+    "accent": "#FFD9A0",
+    "line": "The Travel Planner is a 15-page printable (A4 and US Letter) with a travel countdown, trip budget, bookings page, day plan and packing lists for city, beach, winter, camping and family trips.",
+    "tags": "#travelplanner #packinglist #tripplanning"
+  },
+  "student": {
+    "name": "Student Planner",
+    "url": "https://kitinsight.gumroad.com/l/student-planner",
+    "board": "goals",
+    "color": "#5A2A82",
+    "accent": "#FFE08A",
+    "line": "The Student Planner is a 16-page undated printable (A4 and US Letter) with a weekly planner, assignment tracker, 6 study methods, a 3-week exam plan and a grade tracker.",
+    "tags": "#studentplanner #studytips #examprep"
   }
 }

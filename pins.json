@@ -142,6 +142,58 @@
  },
  {
   "date": "2026-12-24",
+  "slug": "what-to-pack-in-your-hand-luggage",
+  "product": "travel",
+  "badge": "Packing",
+  "title": "What to pack in your hand luggage",
+  "intro": "If your big bag arrives late, this small bag saves your first two days.",
+  "points": [
+   "Passport, tickets, money and cards",
+   "Medicine you take, in the original box",
+   "Phone, charger and power bank",
+   "One set of clean clothes",
+   "Toothbrush and small toothpaste",
+   "Glasses, keys and a warm layer",
+   "An empty water bottle and a snack"
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "job-interview-tomorrow-do-these-7-things-today",
+  "product": "jobs",
+  "badge": "Interview",
+  "title": "Job interview tomorrow? Do these 7 things today",
+  "intro": "A little work the day before makes the morning much calmer.",
+  "points": [
+   "Check the time, place and names",
+   "Check the way there, or test your video and sound",
+   "Read the job ad again",
+   "Practice 3 answers aloud",
+   "Write down 3 questions to ask them",
+   "Print 2 copies of your resume",
+   "Choose clean, simple clothes"
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "3-week-exam-study-plan",
+  "product": "student",
+  "badge": "Exams",
+  "title": "3-week exam study plan",
+  "intro": "Small steps every day are easier than one long night before the exam.",
+  "points": [
+   "Day 21: list exam dates and topics",
+   "Days 20 to 15: go through every topic once",
+   "Day 14: mark topics easy, medium or hard",
+   "Days 13 to 8: hard topics first, test yourself",
+   "Day 7: do one old exam with a clock",
+   "Days 6 to 3: repeat what was wrong",
+   "Day 2: do a second old exam",
+   "Day 1: light repeat, then sleep early"
+  ]
+ },
+ {
+  "date": "2026-12-25",
   "slug": "sinking-funds-plan-for-big-costs-before-they-come",
   "product": "budget",
   "badge": "Beginner guide",
@@ -156,7 +208,7 @@
   ]
  },
  {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "habit-stacking-add-a-new-habit-to-an-old-one",
   "product": "goals",
   "badge": "Simple method",
@@ -171,7 +223,7 @@
   ]
  },
  {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "slug": "is-your-side-hustle-worth-your-time",
   "product": "hustle",
   "badge": "Quick math",
@@ -186,7 +238,7 @@
   ]
  },
  {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "slug": "ai-prompt-for-product-descriptions-that-sell",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -201,7 +253,7 @@
   ]
  },
  {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "slug": "6-easy-ways-to-spend-less-on-groceries",
   "product": "budget",
   "badge": "Food budget",
@@ -217,7 +269,7 @@
   ]
  },
  {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "slug": "plan-a-full-week-of-posts-in-one-hour",
   "product": "calendar",
   "badge": "Save time",
@@ -232,7 +284,7 @@
   ]
  },
  {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "slug": "the-10-minute-sunday-review",
   "product": "goals",
   "badge": "Weekly habit",
@@ -247,7 +299,7 @@
   ]
  },
  {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "slug": "payment-terms-every-freelancer-should-write-down",
   "product": "freelance",
   "badge": "Get paid",
@@ -262,7 +314,7 @@
   ]
  },
  {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "slug": "what-to-do-on-1-january-a-calm-checklist",
   "product": "bundle",
   "badge": "1 January",
@@ -278,7 +330,7 @@
   ]
  },
  {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slug": "debt-snowball-or-avalanche-pick-your-method",
   "product": "budget",
   "badge": "Debt plan",
@@ -294,7 +346,7 @@
   ]
  },
  {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slug": "ai-prompt-to-answer-customer-questions-faster",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -309,7 +361,7 @@
   ]
  },
  {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "slug": "keep-side-hustle-money-separate-5-rules",
   "product": "hustle",
   "badge": "Beginner tips",
@@ -324,7 +376,7 @@
   ]
  },
  {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "slug": "too-tired-for-your-habit-do-the-2-minute-version",
   "product": "goals",
   "badge": "2-minute rule",
@@ -339,7 +391,7 @@
   ]
  },
  {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "slug": "4-content-pillars-so-you-never-run-out-of-ideas",
   "product": "calendar",
   "badge": "Content plan",
@@ -354,7 +406,7 @@
   ]
  },
  {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "slug": "how-to-start-an-emergency-fund-on-a-small-income",
   "product": "budget",
   "badge": "Start small",
@@ -370,7 +422,7 @@
   ]
  },
  {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "slug": "new-client-do-these-5-things-before-you-start-work",
   "product": "freelance",
   "badge": "5 steps",
@@ -385,7 +437,7 @@
   ]
  },
  {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "slug": "turn-one-big-goal-into-4-small-quarters",
   "product": "goals",
   "badge": "Simple plan",
@@ -400,7 +452,7 @@
   ]
  },
  {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "slug": "ai-prompt-to-plan-a-month-of-social-media-posts",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -415,7 +467,7 @@
   ]
  },
  {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slug": "6-small-costs-that-eat-your-side-hustle-profit",
   "product": "hustle",
   "badge": "Hidden costs",
@@ -431,7 +483,7 @@
   ]
  },
  {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slug": "never-miss-a-bill-again-a-simple-system",
   "product": "budget",
   "badge": "Bill system",
@@ -446,7 +498,7 @@
   ]
  },
  {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "slug": "8-hooks-to-start-your-next-post",
   "product": "calendar",
   "badge": "Hook ideas",
@@ -464,7 +516,7 @@
   ]
  },
  {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slug": "10-questions-for-a-better-year",
   "product": "goals",
   "badge": "Reflection",
@@ -484,7 +536,7 @@
   ]
  },
  {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slug": "how-to-say-no-to-extra-free-work",
   "product": "freelance",
   "badge": "Polite reply",
@@ -499,7 +551,7 @@
   ]
  },
  {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slug": "no-spend-week-6-rules-to-try",
   "product": "budget",
   "badge": "No-spend week",
@@ -515,7 +567,7 @@
   ]
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slug": "ai-prompt-to-write-a-short-sales-email",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -530,7 +582,7 @@
   ]
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slug": "a-simple-morning-routine-in-20-minutes",
   "product": "goals",
   "badge": "Morning",
@@ -545,7 +597,7 @@
   ]
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slug": "which-of-your-products-really-makes-money",
   "product": "hustle",
   "badge": "Track this",
@@ -560,7 +612,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slug": "pay-yourself-first-the-easiest-saving-habit",
   "product": "budget",
   "badge": "Pay yourself",
@@ -575,7 +627,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slug": "turn-1-post-into-5-posts",
   "product": "calendar",
   "badge": "Reuse it",
@@ -590,7 +642,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slug": "8-things-every-freelance-invoice-needs",
   "product": "freelance",
   "badge": "Invoice help",
@@ -608,7 +660,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "slug": "missed-your-habits-for-a-week-restart-like-this",
   "product": "goals",
   "badge": "Restart",
@@ -624,7 +676,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "slug": "small-savings-challenge-for-beginners",
   "product": "budget",
   "badge": "10 weeks",
@@ -640,7 +692,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "slug": "ai-prompt-to-find-your-first-10-customers",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -655,7 +707,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-05",
   "slug": "set-side-hustle-goals-you-can-really-check",
   "product": "hustle",
   "badge": "Monthly goals",
@@ -670,7 +722,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-05",
   "slug": "how-often-should-a-small-business-post",
   "product": "calendar",
   "badge": "Rhythm",
@@ -686,7 +738,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-05",
   "slug": "5-parts-of-a-freelance-proposal-clients-say-yes-to",
   "product": "freelance",
   "badge": "Proposal",
