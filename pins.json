@@ -274,17 +274,19 @@
  },
  {
   "date": "2026-12-26",
-  "slug": "is-your-side-hustle-worth-your-time",
-  "product": "hustle",
-  "badge": "Quick math",
-  "title": "Is your side hustle worth your time?",
-  "intro": "A side hustle can look good until you count the hours. Find your real hourly rate.",
+  "slug": "what-is-for-dinner-7-easy-theme-nights",
+  "product": "meals",
+  "badge": "Dinner ideas",
+  "title": "What is for dinner? 7 easy theme nights",
+  "intro": "Give each evening a theme, and choosing dinner gets much faster.",
   "points": [
-   "Add all income for one month",
-   "Take away every cost and fee",
-   "Count all the hours you worked",
-   "Divide profit by hours",
-   "Keep it, fix it or stop it"
+   "Monday: pasta",
+   "Tuesday: soup and bread",
+   "Wednesday: rice and vegetables",
+   "Thursday: eggs, any way you like",
+   "Friday: homemade pizza",
+   "Saturday: something from the oven",
+   "Sunday: leftovers"
   ]
  },
  {
@@ -800,6 +802,21 @@
    "The timeline",
    "The price, with options",
    "The next step to start"
+  ]
+ },
+ {
+  "date": "2027-01-07",
+  "slug": "is-your-side-hustle-worth-your-time",
+  "product": "hustle",
+  "badge": "Quick math",
+  "title": "Is your side hustle worth your time?",
+  "intro": "A side hustle can look good until you count the hours. Find your real hourly rate.",
+  "points": [
+   "Add all income for one month",
+   "Take away every cost and fee",
+   "Count all the hours you worked",
+   "Divide profit by hours",
+   "Keep it, fix it or stop it"
   ]
  }
 ]
