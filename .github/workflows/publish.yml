@@ -1,7 +1,10 @@
 name: Publish today's pins
 on:
   schedule:
+    # GitHub can start these hours late or skip one, so try three times a day.
     - cron: "17 5 * * *"
+    - cron: "41 9 * * *"
+    - cron: "23 14 * * *"
   push:
     branches: [main]
   workflow_dispatch:
