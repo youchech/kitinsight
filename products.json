@@ -115,5 +115,32 @@
     "accent": "#FFE08A",
     "line": "The Student Planner is a 16-page undated printable (A4 and US Letter) with a weekly planner, assignment tracker, 6 study methods, a 3-week exam plan and a grade tracker.",
     "tags": "#studentplanner #studytips #examprep"
+  },
+  "daily": {
+    "name": "Daily Planner",
+    "url": "https://kitinsight.gumroad.com/l/daily-planner",
+    "board": "goals",
+    "color": "#22405C",
+    "accent": "#FFC9A3",
+    "line": "The Daily Planner is a 16-page undated printable (A4 and US Letter) with four kinds of daily pages, a master to-do list, a brain dump, a weekly overview and 40 quick tasks.",
+    "tags": "#dailyplanner #timeblocking #todolist"
+  },
+  "journal": {
+    "name": "365 Journal Prompts",
+    "url": "https://kitinsight.gumroad.com/l/365-journal-prompts",
+    "board": "goals",
+    "color": "#6B2D3E",
+    "accent": "#FFD0C2",
+    "line": "365 Journal Prompts is a 19-page printable (A4 and US Letter) with 365 numbered prompts in 12 themes, plus a daily journal page, a gratitude week and a monthly check-in.",
+    "tags": "#journalprompts #gratitudejournal #journaling"
+  },
+  "reading": {
+    "name": "Reading Journal",
+    "url": "https://kitinsight.gumroad.com/l/reading-journal",
+    "board": "goals",
+    "color": "#2F4A2A",
+    "accent": "#F5DC8C",
+    "line": "The Reading Journal is a 16-page undated printable (A4 and US Letter) with a reading log, a book review page, a 40-book challenge, a daily tracker and book club questions.",
+    "tags": "#readingjournal #readinglog #booklovers"
   }
 }
