@@ -142,5 +142,32 @@
     "accent": "#F5DC8C",
     "line": "The Reading Journal is a 16-page undated printable (A4 and US Letter) with a reading log, a book review page, a 40-book challenge, a daily tracker and book club questions.",
     "tags": "#readingjournal #readinglog #booklovers"
+  },
+  "garden": {
+    "name": "Garden Planner",
+    "url": "https://kitinsight.gumroad.com/l/garden-planner",
+    "board": "home",
+    "color": "#3F5E12",
+    "accent": "#DDF0A6",
+    "line": "The Garden Planner is a 14-page undated printable (A4 and US Letter) with a planting guide for 12 vegetables, a sowing dates counter, a bed grid, a problem finder and a harvest log.",
+    "tags": "#gardenplanner #vegetablegarden #seedstarting"
+  },
+  "pets": {
+    "name": "Pet Care Planner",
+    "url": "https://kitinsight.gumroad.com/l/pet-care-planner",
+    "board": "home",
+    "color": "#0E5E6C",
+    "accent": "#FFD08F",
+    "line": "The Pet Care Planner is a 15-page undated printable (A4 and US Letter) with vet, vaccine and medicine logs, a daily care chart, a danger list for food and plants, pet sitter pages and a lost pet plan.",
+    "tags": "#petcare #dogplanner #petsitter"
+  },
+  "teacher": {
+    "name": "Teacher Planner",
+    "url": "https://kitinsight.gumroad.com/l/teacher-planner",
+    "board": "goals",
+    "color": "#8F1F3D",
+    "accent": "#FFCF9E",
+    "line": "The Teacher Planner is a 15-page undated printable (A4 and US Letter) with lesson, unit and week plans, class and grade lists, a parent contact log, 25 five-minute activities and a substitute page.",
+    "tags": "#teacherplanner #lessonplanning #classroomideas"
   }
 }
