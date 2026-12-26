@@ -169,5 +169,32 @@
     "accent": "#FFCF9E",
     "line": "The Teacher Planner is a 15-page undated printable (A4 and US Letter) with lesson, unit and week plans, class and grade lists, a parent contact log, 25 five-minute activities and a substitute page.",
     "tags": "#teacherplanner #lessonplanning #classroomideas"
+  },
+  "wedding": {
+    "name": "Wedding Planner",
+    "url": "https://kitinsight.gumroad.com/l/wedding-planner-printable",
+    "board": "home",
+    "color": "#7A3B4E",
+    "accent": "#F6CDB0",
+    "line": "The Wedding Planner is a 16-page printable (A4 and US Letter) with checklists from 12 months before to the last day, a budget, a guest list, questions for each service, seating and an hour-by-hour day plan.",
+    "tags": "#weddingplanner #weddingchecklist #bridetobe"
+  },
+  "recipes": {
+    "name": "Family Recipe Book",
+    "url": "https://kitinsight.gumroad.com/l/family-recipe-book",
+    "board": "home",
+    "color": "#7D2E14",
+    "accent": "#FFD9A3",
+    "line": "The Family Recipe Book is a 15-page printable (A4 and US Letter) with blank recipe pages, a baking page, a family recipe interview, half and double amounts, 14 substitutions and pan sizes.",
+    "tags": "#recipebook #recipebinder #familyrecipes"
+  },
+  "party": {
+    "name": "Party and Birthday Planner",
+    "url": "https://kitinsight.gumroad.com/l/party-birthday-planner",
+    "board": "home",
+    "color": "#4A2C7A",
+    "accent": "#FFD36E",
+    "line": "The Party and Birthday Planner is a 15-page printable (A4 and US Letter) with a checklist, a budget, invitation texts, food amounts for each guest, party plans for ages 1 to 12 and 12 games with rules.",
+    "tags": "#partyplanner #birthdayparty #partygames"
   }
 }
