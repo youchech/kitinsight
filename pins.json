@@ -393,82 +393,107 @@
  },
  {
   "date": "2026-12-29",
-  "slug": "ai-prompt-for-product-descriptions-that-sell",
-  "product": "prompts",
-  "badge": "Copy and paste",
-  "title": "AI prompt for product descriptions that sell",
-  "intro": "Change the words in brackets, then edit the answer so it sounds like you.",
+  "slug": "start-walking-again-a-gentle-first-week",
+  "product": "workout",
+  "badge": "Start small",
+  "title": "Start walking again: a gentle first week",
+  "intro": "You do not need a gym or a big plan. Three short walks are a good start.",
   "points": [
-   "Write a product description for [product].",
-   "The buyer is [customer] and their problem is [problem].",
-   "Show 3 benefits, not features.",
-   "Use short, simple sentences.",
-   "End with one clear call to action."
+   "Pick 3 days, such as Monday, Wednesday and Friday",
+   "Walk for 15 minutes each time",
+   "Go at the same time of day",
+   "Put your shoes and clothes ready the evening before",
+   "Walk at a speed where you can still talk",
+   "Write down each walk the same day",
+   "Health problem? Ask your doctor first"
   ]
  },
  {
   "date": "2026-12-29",
-  "slug": "6-easy-ways-to-spend-less-on-groceries",
-  "product": "budget",
-  "badge": "Food budget",
-  "title": "6 easy ways to spend less on groceries",
-  "intro": "Food is one of the biggest costs at home, and one of the easiest to change this week.",
+  "slug": "keep-it-or-let-it-go-5-questions-to-ask",
+  "product": "declutter",
+  "badge": "Declutter",
+  "title": "Keep it or let it go? 5 questions to ask",
+  "intro": "Hold one thing at a time and ask these questions in order.",
   "points": [
-   "Plan meals for 5 days",
-   "Check the fridge first",
-   "Write a list and follow it",
-   "Never shop hungry",
-   "Cook double and freeze half",
-   "Compare the price per kilo"
+   "Is it broken or too old to use?",
+   "Did I use it in the last 12 months?",
+   "Do I have another one that does the same job?",
+   "Would I buy it again today?",
+   "Does it have a place in my home?",
+   "Not sure? Put it in a box and write a date on it, 3 months from today"
   ]
  },
  {
   "date": "2026-12-29",
-  "slug": "plan-a-full-week-of-posts-in-one-hour",
-  "product": "calendar",
-  "badge": "Save time",
-  "title": "Plan a full week of posts in one hour",
-  "intro": "Stop asking what to post every morning. Do the thinking once, then only publish.",
+  "slug": "the-10-minute-car-check-to-do-every-month",
+  "product": "car",
+  "badge": "Car care",
+  "title": "The 10-minute car check to do every month",
+  "intro": "Park on flat ground, with the engine cold and off. Your car manual always comes first.",
   "points": [
-   "10 min: choose 7 ideas",
-   "25 min: write all captions",
-   "15 min: make the images",
-   "10 min: schedule everything",
-   "Next week: repeat what worked"
+   "Tires: check the pressure, and the spare too",
+   "Tread: look for nails, cracks and uneven wear",
+   "Oil: the level is between min and max",
+   "Coolant: look from outside, never open it hot",
+   "Washer fluid: fill it up",
+   "Lights: check that all of them work",
+   "Wipers: they should leave no lines"
   ]
  },
  {
   "date": "2026-12-30",
-  "slug": "the-10-minute-sunday-review",
-  "product": "goals",
-  "badge": "Weekly habit",
-  "title": "The 10-minute Sunday review",
-  "intro": "A short review every week keeps your goals alive after January.",
+  "slug": "the-emergency-list-every-family-needs-on-the-fridge",
+  "product": "emergency",
+  "badge": "Be ready",
+  "title": "The emergency list every family needs on the fridge",
+  "intro": "Write it once, hang it on the fridge and take a photo of it.",
   "points": [
-   "What went well this week?",
-   "What did not work, and why?",
-   "Did I do my habits?",
-   "What are my top 3 tasks next week?",
-   "What can I say no to?"
+   "Police, fire and ambulance numbers",
+   "Poison help line in your country",
+   "Doctor, dentist and nearest hospital",
+   "Your full address, to read out on the phone",
+   "Electricity, gas and water companies",
+   "Two people who can come fast",
+   "A place to meet outside your home"
   ]
  },
  {
   "date": "2026-12-30",
-  "slug": "payment-terms-every-freelancer-should-write-down",
-  "product": "freelance",
-  "badge": "Get paid",
-  "title": "Payment terms every freelancer should write down",
-  "intro": "Most late payments start with unclear terms. Agree on them before you start.",
+  "slug": "what-to-pack-in-your-first-night-box",
+  "product": "moving",
+  "badge": "Moving day",
+  "title": "What to pack in your first night box",
+  "intro": "After a long moving day you do not want to open 20 boxes. Pack this one last and open it first.",
   "points": [
-   "Deposit before work starts",
-   "The due date, for example 14 days",
-   "How the client can pay",
-   "What happens if payment is late",
-   "How many revisions are included"
+   "Sheets, pillows and towels",
+   "Toilet paper, soap and toothbrushes",
+   "Phone chargers and a lamp",
+   "Clothes for the next day",
+   "Snacks, water, cups and plates",
+   "Scissors, tape and a small tool set",
+   "Keep medicine and papers with you, not in the truck"
   ]
  },
  {
   "date": "2026-12-30",
+  "slug": "hospital-bag-checklist-for-the-big-day",
+  "product": "baby",
+  "badge": "Baby is coming",
+  "title": "Hospital bag checklist for the big day",
+  "intro": "Pack it a few weeks early, and ask your hospital what it already gives you.",
+  "points": [
+   "ID, insurance card and medical papers",
+   "Phone and a long charging cable",
+   "Loose clothes, socks and slippers",
+   "Toothbrush and other wash things",
+   "Clothes, a hat and a blanket for the baby",
+   "Snacks and drinks for your partner",
+   "A car seat for the ride home"
+  ]
+ },
+ {
+  "date": "2026-12-31",
   "slug": "what-to-do-on-1-january-a-calm-checklist",
   "product": "bundle",
   "badge": "1 January",
@@ -485,6 +510,82 @@
  },
  {
   "date": "2026-12-31",
+  "slug": "ai-prompt-for-product-descriptions-that-sell",
+  "product": "prompts",
+  "badge": "Copy and paste",
+  "title": "AI prompt for product descriptions that sell",
+  "intro": "Change the words in brackets, then edit the answer so it sounds like you.",
+  "points": [
+   "Write a product description for [product].",
+   "The buyer is [customer] and their problem is [problem].",
+   "Show 3 benefits, not features.",
+   "Use short, simple sentences.",
+   "End with one clear call to action."
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "slug": "6-easy-ways-to-spend-less-on-groceries",
+  "product": "budget",
+  "badge": "Food budget",
+  "title": "6 easy ways to spend less on groceries",
+  "intro": "Food is one of the biggest costs at home, and one of the easiest to change this week.",
+  "points": [
+   "Plan meals for 5 days",
+   "Check the fridge first",
+   "Write a list and follow it",
+   "Never shop hungry",
+   "Cook double and freeze half",
+   "Compare the price per kilo"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "plan-a-full-week-of-posts-in-one-hour",
+  "product": "calendar",
+  "badge": "Save time",
+  "title": "Plan a full week of posts in one hour",
+  "intro": "Stop asking what to post every morning. Do the thinking once, then only publish.",
+  "points": [
+   "10 min: choose 7 ideas",
+   "25 min: write all captions",
+   "15 min: make the images",
+   "10 min: schedule everything",
+   "Next week: repeat what worked"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "the-10-minute-sunday-review",
+  "product": "goals",
+  "badge": "Weekly habit",
+  "title": "The 10-minute Sunday review",
+  "intro": "A short review every week keeps your goals alive after January.",
+  "points": [
+   "What went well this week?",
+   "What did not work, and why?",
+   "Did I do my habits?",
+   "What are my top 3 tasks next week?",
+   "What can I say no to?"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "payment-terms-every-freelancer-should-write-down",
+  "product": "freelance",
+  "badge": "Get paid",
+  "title": "Payment terms every freelancer should write down",
+  "intro": "Most late payments start with unclear terms. Agree on them before you start.",
+  "points": [
+   "Deposit before work starts",
+   "The due date, for example 14 days",
+   "How the client can pay",
+   "What happens if payment is late",
+   "How many revisions are included"
+  ]
+ },
+ {
+  "date": "2027-01-02",
   "slug": "debt-snowball-or-avalanche-pick-your-method",
   "product": "budget",
   "badge": "Debt plan",
@@ -500,7 +601,7 @@
   ]
  },
  {
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "slug": "ai-prompt-to-answer-customer-questions-faster",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -515,7 +616,7 @@
   ]
  },
  {
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "slug": "keep-side-hustle-money-separate-5-rules",
   "product": "hustle",
   "badge": "Beginner tips",
@@ -530,7 +631,7 @@
   ]
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-03",
   "slug": "too-tired-for-your-habit-do-the-2-minute-version",
   "product": "goals",
   "badge": "2-minute rule",
@@ -545,7 +646,7 @@
   ]
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-03",
   "slug": "4-content-pillars-so-you-never-run-out-of-ideas",
   "product": "calendar",
   "badge": "Content plan",
@@ -560,7 +661,7 @@
   ]
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-03",
   "slug": "how-to-start-an-emergency-fund-on-a-small-income",
   "product": "budget",
   "badge": "Start small",
@@ -576,7 +677,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-04",
   "slug": "new-client-do-these-5-things-before-you-start-work",
   "product": "freelance",
   "badge": "5 steps",
@@ -591,7 +692,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-04",
   "slug": "turn-one-big-goal-into-4-small-quarters",
   "product": "goals",
   "badge": "Simple plan",
@@ -606,7 +707,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-04",
   "slug": "ai-prompt-to-plan-a-month-of-social-media-posts",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -621,7 +722,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-05",
   "slug": "6-small-costs-that-eat-your-side-hustle-profit",
   "product": "hustle",
   "badge": "Hidden costs",
@@ -637,7 +738,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-05",
   "slug": "never-miss-a-bill-again-a-simple-system",
   "product": "budget",
   "badge": "Bill system",
@@ -652,7 +753,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-05",
   "slug": "8-hooks-to-start-your-next-post",
   "product": "calendar",
   "badge": "Hook ideas",
@@ -670,7 +771,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-06",
   "slug": "10-questions-for-a-better-year",
   "product": "goals",
   "badge": "Reflection",
@@ -690,7 +791,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-06",
   "slug": "how-to-say-no-to-extra-free-work",
   "product": "freelance",
   "badge": "Polite reply",
@@ -705,7 +806,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-06",
   "slug": "no-spend-week-6-rules-to-try",
   "product": "budget",
   "badge": "No-spend week",
@@ -721,7 +822,7 @@
   ]
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-07",
   "slug": "ai-prompt-to-write-a-short-sales-email",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -736,7 +837,7 @@
   ]
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-07",
   "slug": "a-simple-morning-routine-in-20-minutes",
   "product": "goals",
   "badge": "Morning",
@@ -751,7 +852,7 @@
   ]
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-07",
   "slug": "which-of-your-products-really-makes-money",
   "product": "hustle",
   "badge": "Track this",
@@ -766,7 +867,7 @@
   ]
  },
  {
-  "date": "2027-01-06",
+  "date": "2027-01-08",
   "slug": "pay-yourself-first-the-easiest-saving-habit",
   "product": "budget",
   "badge": "Pay yourself",
@@ -781,7 +882,7 @@
   ]
  },
  {
-  "date": "2027-01-06",
+  "date": "2027-01-08",
   "slug": "turn-1-post-into-5-posts",
   "product": "calendar",
   "badge": "Reuse it",
@@ -796,7 +897,7 @@
   ]
  },
  {
-  "date": "2027-01-06",
+  "date": "2027-01-08",
   "slug": "8-things-every-freelance-invoice-needs",
   "product": "freelance",
   "badge": "Invoice help",
@@ -814,7 +915,7 @@
   ]
  },
  {
-  "date": "2027-01-07",
+  "date": "2027-01-09",
   "slug": "missed-your-habits-for-a-week-restart-like-this",
   "product": "goals",
   "badge": "Restart",
@@ -830,7 +931,7 @@
   ]
  },
  {
-  "date": "2027-01-07",
+  "date": "2027-01-09",
   "slug": "small-savings-challenge-for-beginners",
   "product": "budget",
   "badge": "10 weeks",
@@ -846,7 +947,7 @@
   ]
  },
  {
-  "date": "2027-01-07",
+  "date": "2027-01-09",
   "slug": "ai-prompt-to-find-your-first-10-customers",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -861,7 +962,7 @@
   ]
  },
  {
-  "date": "2027-01-08",
+  "date": "2027-01-10",
   "slug": "set-side-hustle-goals-you-can-really-check",
   "product": "hustle",
   "badge": "Monthly goals",
@@ -876,7 +977,7 @@
   ]
  },
  {
-  "date": "2027-01-08",
+  "date": "2027-01-10",
   "slug": "how-often-should-a-small-business-post",
   "product": "calendar",
   "badge": "Rhythm",
@@ -892,7 +993,7 @@
   ]
  },
  {
-  "date": "2027-01-08",
+  "date": "2027-01-10",
   "slug": "5-parts-of-a-freelance-proposal-clients-say-yes-to",
   "product": "freelance",
   "badge": "Proposal",
@@ -907,7 +1008,7 @@
   ]
  },
  {
-  "date": "2027-01-09",
+  "date": "2027-01-11",
   "slug": "is-your-side-hustle-worth-your-time",
   "product": "hustle",
   "badge": "Quick math",
@@ -922,7 +1023,7 @@
   ]
  },
  {
-  "date": "2027-01-09",
+  "date": "2027-01-11",
   "slug": "declutter-one-small-spot-a-day-for-a-week",
   "product": "cleaning",
   "badge": "January reset",
@@ -939,7 +1040,7 @@
   ]
  },
  {
-  "date": "2027-01-09",
+  "date": "2027-01-11",
   "slug": "what-to-do-after-a-job-interview",
   "product": "jobs",
   "badge": "After the interview",

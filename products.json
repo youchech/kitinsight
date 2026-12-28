@@ -196,5 +196,59 @@
     "accent": "#FFD36E",
     "line": "The Party and Birthday Planner is a 15-page printable (A4 and US Letter) with a checklist, a budget, invitation texts, food amounts for each guest, party plans for ages 1 to 12 and 12 games with rules.",
     "tags": "#partyplanner #birthdayparty #partygames"
+  },
+  "moving": {
+    "name": "Moving House Planner",
+    "url": "https://kitinsight.gumroad.com/l/moving-house-planner",
+    "board": "home",
+    "color": "#264A7A",
+    "accent": "#FFC65C",
+    "line": "The Moving House Planner is a 15-page printable (A4 and US Letter) with an 8-week checklist, a budget, an address change list, a packing plan by room, a numbered box list and an hour plan for moving day.",
+    "tags": "#movingchecklist #movinghouse #packingtips"
+  },
+  "car": {
+    "name": "Car Care and Maintenance Log",
+    "url": "https://kitinsight.gumroad.com/l/car-maintenance-log",
+    "board": "home",
+    "color": "#333D47",
+    "accent": "#FFB09C",
+    "line": "The Car Care and Maintenance Log is a 15-page printable (A4 and US Letter) with a service plan, a repair log, a 10-minute monthly check, tire and fuel logs, a yearly cost table and a warning light guide.",
+    "tags": "#carmaintenance #carcare #cartips"
+  },
+  "baby": {
+    "name": "Baby First Year Book",
+    "url": "https://kitinsight.gumroad.com/l/baby-first-year-book",
+    "board": "home",
+    "color": "#46578F",
+    "accent": "#FFCDB5",
+    "line": "The Baby First Year Book is a 16-page printable (A4 and US Letter) with a hospital bag list, a daily feeding, sleep and diaper log, doctor visit pages, a home safety check and month pages 1 to 12.",
+    "tags": "#babybook #hospitalbag #newmom"
+  },
+  "workout": {
+    "name": "Workout and Walking Log",
+    "url": "https://kitinsight.gumroad.com/l/workout-walking-log",
+    "board": "goals",
+    "color": "#96330F",
+    "accent": "#FFCB94",
+    "line": "The Workout and Walking Log is a 14-page printable (A4 and US Letter) with strength, home workout, walking and cardio logs, an 8-week walking plan, a weekly review and personal records.",
+    "tags": "#workoutlog #walkingplan #fitnessplanner"
+  },
+  "emergency": {
+    "name": "Family Emergency Binder",
+    "url": "https://kitinsight.gumroad.com/l/family-emergency-binder",
+    "board": "home",
+    "color": "#821A2B",
+    "accent": "#F6CE8E",
+    "line": "The Family Emergency Binder is a 15-page printable (A4 and US Letter) with emergency numbers, health facts, a meeting plan, a fire plan, an emergency kit list and lists for papers, bills and insurance.",
+    "tags": "#emergencybinder #emergencyplan #familybinder"
+  },
+  "declutter": {
+    "name": "30-Day Declutter Workbook",
+    "url": "https://kitinsight.gumroad.com/l/declutter-workbook",
+    "board": "home",
+    "color": "#24603F",
+    "accent": "#FFD782",
+    "line": "The 30-Day Declutter Workbook is a 15-page printable (A4 and US Letter) with a 30-day plan, questions that help you decide, checklists for each room, papers and toys, plus sell and give-away lists.",
+    "tags": "#declutter #declutteringtips #homeorganization"
   }
 }
