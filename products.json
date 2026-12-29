@@ -250,5 +250,32 @@
     "accent": "#FFD782",
     "line": "The 30-Day Declutter Workbook is a 15-page printable (A4 and US Letter) with a 30-day plan, questions that help you decide, checklists for each room, papers and toys, plus sell and give-away lists.",
     "tags": "#declutter #declutteringtips #homeorganization"
+  },
+  "password": {
+    "name": "Password Book and Account Log",
+    "url": "https://kitinsight.gumroad.com/l/password-book",
+    "board": "home",
+    "color": "#1A4F5A",
+    "accent": "#FFD394",
+    "line": "The Password Book is a 17-page printable (A4 and US Letter) with account pages from A to Z, email, money, Wi-Fi and device pages, 2-step login codes, a hacked account checklist and a scam check.",
+    "tags": "#passwordbook #internetsafety #passwordtracker"
+  },
+  "crochet": {
+    "name": "Crochet and Knitting Planner",
+    "url": "https://kitinsight.gumroad.com/l/crochet-knitting-planner",
+    "board": "home",
+    "color": "#6A3152",
+    "accent": "#FFD0DF",
+    "line": "The Crochet and Knitting Planner is a 16-page printable (A4 and US Letter) with project pages, a row counter, yarn weight and hook size tables, US and UK words, a yarn calculator, a blanket planner and a gift plan.",
+    "tags": "#crochettips #knittingplanner #crochetforbeginners"
+  },
+  "renovation": {
+    "name": "Home Renovation Planner",
+    "url": "https://kitinsight.gumroad.com/l/home-renovation-planner",
+    "board": "home",
+    "color": "#4A3D31",
+    "accent": "#FFCF8A",
+    "line": "The Home Renovation Planner is a 16-page printable (A4 and US Letter) with a budget, room pages, paint and floor calculators, an offer comparison, a contract check, a 14-step order of work, and kitchen and bathroom plans.",
+    "tags": "#homerenovation #renovationplanner #kitchenremodel"
   }
 }

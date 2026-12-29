@@ -443,53 +443,55 @@
  },
  {
   "date": "2026-12-30",
-  "slug": "the-emergency-list-every-family-needs-on-the-fridge",
-  "product": "emergency",
-  "badge": "Be ready",
-  "title": "The emergency list every family needs on the fridge",
-  "intro": "Write it once, hang it on the fridge and take a photo of it.",
+  "slug": "account-hacked-what-to-do-first",
+  "product": "password",
+  "badge": "Online safety",
+  "title": "Account hacked? What to do first",
+  "intro": "Stay calm and go step by step. Start with your main email, because it can open your other accounts.",
   "points": [
-   "Police, fire and ambulance numbers",
-   "Poison help line in your country",
-   "Doctor, dentist and nearest hospital",
-   "Your full address, to read out on the phone",
-   "Electricity, gas and water companies",
-   "Two people who can come fast",
-   "A place to meet outside your home"
+   "Open the real website yourself, never a link in a message",
+   "Make a new, long password",
+   "Sign out of all devices",
+   "Turn on 2-step login",
+   "Check that the recovery email and phone are yours",
+   "Change the old password on other websites too",
+   "Is money involved? Call your bank at once",
+   "Tell your contacts not to click on strange messages"
   ]
  },
  {
   "date": "2026-12-30",
-  "slug": "what-to-pack-in-your-first-night-box",
-  "product": "moving",
-  "badge": "Moving day",
-  "title": "What to pack in your first night box",
-  "intro": "After a long moving day you do not want to open 20 boxes. Pack this one last and open it first.",
+  "slug": "is-your-crochet-pattern-us-or-uk",
+  "product": "crochet",
+  "badge": "Crochet help",
+  "title": "Is your crochet pattern US or UK? How to tell",
+  "intro": "The same word can mean a different stitch. Check this before you start, so your project gets the right size.",
   "points": [
-   "Sheets, pillows and towels",
-   "Toilet paper, soap and toothbrushes",
-   "Phone chargers and a lamp",
-   "Clothes for the next day",
-   "Snacks, water, cups and plates",
-   "Scissors, tape and a small tool set",
-   "Keep medicine and papers with you, not in the truck"
+   "You see \"single crochet\"? The pattern is US",
+   "US single crochet = UK double crochet",
+   "US double crochet = UK treble",
+   "US half double crochet = UK half treble",
+   "US treble = UK double treble",
+   "\"Skip\" is US, \"miss\" is UK",
+   "\"Gauge\" is US, \"tension\" is UK"
   ]
  },
  {
   "date": "2026-12-30",
-  "slug": "hospital-bag-checklist-for-the-big-day",
-  "product": "baby",
-  "badge": "Baby is coming",
-  "title": "Hospital bag checklist for the big day",
-  "intro": "Pack it a few weeks early, and ask your hospital what it already gives you.",
+  "slug": "home-renovation-right-order-of-work",
+  "product": "renovation",
+  "badge": "Renovation plan",
+  "title": "Home renovation: what to do first, step by step",
+  "intro": "Work from dirty to clean. The order can change in your home, so ask the people who do the work.",
   "points": [
-   "ID, insurance card and medical papers",
-   "Phone and a long charging cable",
-   "Loose clothes, socks and slippers",
-   "Toothbrush and other wash things",
-   "Clothes, a hat and a blanket for the baby",
-   "Snacks and drinks for your partner",
-   "A car seat for the ride home"
+   "Permits, tests and things that take long to arrive",
+   "Protect the floors and take out old things",
+   "Walls, windows and roof",
+   "Pipes and cables inside the walls",
+   "Close the walls, plaster and let it dry",
+   "Tiles, then paint: ceiling first, then walls",
+   "Floor, then kitchen and bathroom",
+   "Doors, lamps and the last check"
   ]
  },
  {
@@ -510,6 +512,57 @@
  },
  {
   "date": "2026-12-31",
+  "slug": "the-emergency-list-every-family-needs-on-the-fridge",
+  "product": "emergency",
+  "badge": "Be ready",
+  "title": "The emergency list every family needs on the fridge",
+  "intro": "Write it once, hang it on the fridge and take a photo of it.",
+  "points": [
+   "Police, fire and ambulance numbers",
+   "Poison help line in your country",
+   "Doctor, dentist and nearest hospital",
+   "Your full address, to read out on the phone",
+   "Electricity, gas and water companies",
+   "Two people who can come fast",
+   "A place to meet outside your home"
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "slug": "what-to-pack-in-your-first-night-box",
+  "product": "moving",
+  "badge": "Moving day",
+  "title": "What to pack in your first night box",
+  "intro": "After a long moving day you do not want to open 20 boxes. Pack this one last and open it first.",
+  "points": [
+   "Sheets, pillows and towels",
+   "Toilet paper, soap and toothbrushes",
+   "Phone chargers and a lamp",
+   "Clothes for the next day",
+   "Snacks, water, cups and plates",
+   "Scissors, tape and a small tool set",
+   "Keep medicine and papers with you, not in the truck"
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "hospital-bag-checklist-for-the-big-day",
+  "product": "baby",
+  "badge": "Baby is coming",
+  "title": "Hospital bag checklist for the big day",
+  "intro": "Pack it a few weeks early, and ask your hospital what it already gives you.",
+  "points": [
+   "ID, insurance card and medical papers",
+   "Phone and a long charging cable",
+   "Loose clothes, socks and slippers",
+   "Toothbrush and other wash things",
+   "Clothes, a hat and a blanket for the baby",
+   "Snacks and drinks for your partner",
+   "A car seat for the ride home"
+  ]
+ },
+ {
+  "date": "2027-01-01",
   "slug": "ai-prompt-for-product-descriptions-that-sell",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -524,7 +577,7 @@
   ]
  },
  {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slug": "6-easy-ways-to-spend-less-on-groceries",
   "product": "budget",
   "badge": "Food budget",
@@ -540,7 +593,7 @@
   ]
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slug": "plan-a-full-week-of-posts-in-one-hour",
   "product": "calendar",
   "badge": "Save time",
@@ -555,7 +608,7 @@
   ]
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slug": "the-10-minute-sunday-review",
   "product": "goals",
   "badge": "Weekly habit",
@@ -570,7 +623,7 @@
   ]
  },
  {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "slug": "payment-terms-every-freelancer-should-write-down",
   "product": "freelance",
   "badge": "Get paid",
@@ -585,7 +638,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slug": "debt-snowball-or-avalanche-pick-your-method",
   "product": "budget",
   "badge": "Debt plan",
@@ -601,7 +654,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slug": "ai-prompt-to-answer-customer-questions-faster",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -616,7 +669,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slug": "keep-side-hustle-money-separate-5-rules",
   "product": "hustle",
   "badge": "Beginner tips",
@@ -631,7 +684,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "slug": "too-tired-for-your-habit-do-the-2-minute-version",
   "product": "goals",
   "badge": "2-minute rule",
@@ -646,7 +699,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "slug": "4-content-pillars-so-you-never-run-out-of-ideas",
   "product": "calendar",
   "badge": "Content plan",
@@ -661,7 +714,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "slug": "how-to-start-an-emergency-fund-on-a-small-income",
   "product": "budget",
   "badge": "Start small",
@@ -677,7 +730,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-05",
   "slug": "new-client-do-these-5-things-before-you-start-work",
   "product": "freelance",
   "badge": "5 steps",
@@ -692,7 +745,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-05",
   "slug": "turn-one-big-goal-into-4-small-quarters",
   "product": "goals",
   "badge": "Simple plan",
@@ -707,7 +760,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-05",
   "slug": "ai-prompt-to-plan-a-month-of-social-media-posts",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -722,7 +775,7 @@
   ]
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-06",
   "slug": "6-small-costs-that-eat-your-side-hustle-profit",
   "product": "hustle",
   "badge": "Hidden costs",
@@ -738,7 +791,7 @@
   ]
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-06",
   "slug": "never-miss-a-bill-again-a-simple-system",
   "product": "budget",
   "badge": "Bill system",
@@ -753,7 +806,7 @@
   ]
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-06",
   "slug": "8-hooks-to-start-your-next-post",
   "product": "calendar",
   "badge": "Hook ideas",
@@ -771,7 +824,7 @@
   ]
  },
  {
-  "date": "2027-01-06",
+  "date": "2027-01-07",
   "slug": "10-questions-for-a-better-year",
   "product": "goals",
   "badge": "Reflection",
@@ -791,7 +844,7 @@
   ]
  },
  {
-  "date": "2027-01-06",
+  "date": "2027-01-07",
   "slug": "how-to-say-no-to-extra-free-work",
   "product": "freelance",
   "badge": "Polite reply",
@@ -806,7 +859,7 @@
   ]
  },
  {
-  "date": "2027-01-06",
+  "date": "2027-01-07",
   "slug": "no-spend-week-6-rules-to-try",
   "product": "budget",
   "badge": "No-spend week",
@@ -822,7 +875,7 @@
   ]
  },
  {
-  "date": "2027-01-07",
+  "date": "2027-01-08",
   "slug": "ai-prompt-to-write-a-short-sales-email",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -837,7 +890,7 @@
   ]
  },
  {
-  "date": "2027-01-07",
+  "date": "2027-01-08",
   "slug": "a-simple-morning-routine-in-20-minutes",
   "product": "goals",
   "badge": "Morning",
@@ -852,7 +905,7 @@
   ]
  },
  {
-  "date": "2027-01-07",
+  "date": "2027-01-08",
   "slug": "which-of-your-products-really-makes-money",
   "product": "hustle",
   "badge": "Track this",
@@ -867,7 +920,7 @@
   ]
  },
  {
-  "date": "2027-01-08",
+  "date": "2027-01-09",
   "slug": "pay-yourself-first-the-easiest-saving-habit",
   "product": "budget",
   "badge": "Pay yourself",
@@ -882,7 +935,7 @@
   ]
  },
  {
-  "date": "2027-01-08",
+  "date": "2027-01-09",
   "slug": "turn-1-post-into-5-posts",
   "product": "calendar",
   "badge": "Reuse it",
@@ -897,7 +950,7 @@
   ]
  },
  {
-  "date": "2027-01-08",
+  "date": "2027-01-09",
   "slug": "8-things-every-freelance-invoice-needs",
   "product": "freelance",
   "badge": "Invoice help",
@@ -915,7 +968,7 @@
   ]
  },
  {
-  "date": "2027-01-09",
+  "date": "2027-01-10",
   "slug": "missed-your-habits-for-a-week-restart-like-this",
   "product": "goals",
   "badge": "Restart",
@@ -931,7 +984,7 @@
   ]
  },
  {
-  "date": "2027-01-09",
+  "date": "2027-01-10",
   "slug": "small-savings-challenge-for-beginners",
   "product": "budget",
   "badge": "10 weeks",
@@ -947,7 +1000,7 @@
   ]
  },
  {
-  "date": "2027-01-09",
+  "date": "2027-01-10",
   "slug": "ai-prompt-to-find-your-first-10-customers",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -962,7 +1015,7 @@
   ]
  },
  {
-  "date": "2027-01-10",
+  "date": "2027-01-11",
   "slug": "set-side-hustle-goals-you-can-really-check",
   "product": "hustle",
   "badge": "Monthly goals",
@@ -977,7 +1030,7 @@
   ]
  },
  {
-  "date": "2027-01-10",
+  "date": "2027-01-11",
   "slug": "how-often-should-a-small-business-post",
   "product": "calendar",
   "badge": "Rhythm",
@@ -993,7 +1046,7 @@
   ]
  },
  {
-  "date": "2027-01-10",
+  "date": "2027-01-11",
   "slug": "5-parts-of-a-freelance-proposal-clients-say-yes-to",
   "product": "freelance",
   "badge": "Proposal",
@@ -1008,7 +1061,7 @@
   ]
  },
  {
-  "date": "2027-01-11",
+  "date": "2027-01-12",
   "slug": "is-your-side-hustle-worth-your-time",
   "product": "hustle",
   "badge": "Quick math",
@@ -1023,7 +1076,7 @@
   ]
  },
  {
-  "date": "2027-01-11",
+  "date": "2027-01-12",
   "slug": "declutter-one-small-spot-a-day-for-a-week",
   "product": "cleaning",
   "badge": "January reset",
@@ -1040,7 +1093,7 @@
   ]
  },
  {
-  "date": "2027-01-11",
+  "date": "2027-01-12",
   "slug": "what-to-do-after-a-job-interview",
   "product": "jobs",
   "badge": "After the interview",
