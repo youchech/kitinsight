@@ -277,5 +277,32 @@
     "accent": "#FFCF8A",
     "line": "The Home Renovation Planner is a 16-page printable (A4 and US Letter) with a budget, room pages, paint and floor calculators, an offer comparison, a contract check, a 14-step order of work, and kitchen and bathroom plans.",
     "tags": "#homerenovation #renovationplanner #kitchenremodel"
+  },
+  "sewing": {
+    "name": "Sewing Planner",
+    "url": "https://kitinsight.gumroad.com/l/sewing-planner",
+    "board": "home",
+    "color": "#22506A",
+    "accent": "#FFD59A",
+    "line": "The Sewing Planner is a 16-page printable (A4 and US Letter) with project pages, body measurements, a needle guide, inch to cm tables, a skirt, curtain and pillow calculator, a quilt planner and a machine problem finder.",
+    "tags": "#sewingtips #sewingplanner #sewingforbeginners"
+  },
+  "household": {
+    "name": "Household Planner",
+    "url": "https://kitinsight.gumroad.com/l/household-planner",
+    "board": "home",
+    "color": "#3A5A42",
+    "accent": "#FFDC96",
+    "line": "The Household Planner is a 17-page printable (A4 and US Letter) with a bill list, subscription check, renewal dates, a 20-minute weekly routine, a month page, seasonal home upkeep, repair and warranty logs, meter readings and a laundry guide.",
+    "tags": "#householdplanner #homemanagement #billtracker"
+  },
+  "homebuying": {
+    "name": "Home Buying Planner",
+    "url": "https://kitinsight.gumroad.com/l/home-buying-planner",
+    "board": "home",
+    "color": "#5A2C44",
+    "accent": "#FFD2B0",
+    "line": "The Home Buying Planner is a 15-page printable (A4 and US Letter) with cost pages, a lender comparison, a home visit checklist, a page to compare three homes, an inspection page, an offer page, a timeline and a closing day checklist.",
+    "tags": "#homebuyingtips #househunting #firsttimehomebuyer"
   }
 }
