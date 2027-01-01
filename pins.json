@@ -598,6 +598,57 @@
  },
  {
   "date": "2027-01-02",
+  "slug": "how-to-start-your-family-tree-this-weekend",
+  "product": "familytree",
+  "badge": "Family history",
+  "title": "How to start your family tree this weekend",
+  "intro": "You do not need a website to begin. Start with yourself and go back one step at a time.",
+  "points": [
+   "Write down you, your parents and grandparents",
+   "Call your oldest relative and ask for stories",
+   "Look at the back of old photos for names",
+   "Ask before you record the talk",
+   "Write the last name before marriage too",
+   "Note where you found each fact",
+   "Choose one person to research next"
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "how-to-read-the-whole-bible-in-one-year",
+  "product": "bible",
+  "badge": "Start any day",
+  "title": "How to read the whole Bible in one year",
+  "intro": "The 66 books that all common Bibles share have 1,189 chapters. Small daily readings make that possible.",
+  "points": [
+   "Read 3 or 4 chapters a day",
+   "Mix one Old and one New Testament reading",
+   "Keep the same time and place each day",
+   "Tick each reading when it is done",
+   "Write down one thought or verse",
+   "Missed a day? Go on with today",
+   "Too much? Start with John, one chapter a day"
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "learn-a-language-in-15-minutes-a-day",
+  "product": "language",
+  "badge": "15-minute routine",
+  "title": "Learn a language in 15 minutes a day",
+  "intro": "A short time every day is easier to keep than two hours on Sunday. Use this simple routine.",
+  "points": [
+   "5 minutes: review old words",
+   "5 minutes: learn 5 new words in sentences",
+   "5 minutes: listen and repeat aloud",
+   "Bad day? Just review 10 words",
+   "Review new words after 1, 3, 7, 14 and 30 days",
+   "Put labels on things at home",
+   "Speak early, even with few words"
+  ]
+ },
+ {
+  "date": "2027-01-03",
   "slug": "hospital-bag-checklist-for-the-big-day",
   "product": "baby",
   "badge": "Baby is coming",
@@ -614,7 +665,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slug": "ai-prompt-for-product-descriptions-that-sell",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -629,7 +680,7 @@
   ]
  },
  {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "slug": "6-easy-ways-to-spend-less-on-groceries",
   "product": "budget",
   "badge": "Food budget",
@@ -645,7 +696,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "slug": "plan-a-full-week-of-posts-in-one-hour",
   "product": "calendar",
   "badge": "Save time",
@@ -660,7 +711,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "slug": "the-10-minute-sunday-review",
   "product": "goals",
   "badge": "Weekly habit",
@@ -675,7 +726,7 @@
   ]
  },
  {
-  "date": "2027-01-03",
+  "date": "2027-01-04",
   "slug": "payment-terms-every-freelancer-should-write-down",
   "product": "freelance",
   "badge": "Get paid",
@@ -690,7 +741,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-05",
   "slug": "debt-snowball-or-avalanche-pick-your-method",
   "product": "budget",
   "badge": "Debt plan",
@@ -706,7 +757,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-05",
   "slug": "ai-prompt-to-answer-customer-questions-faster",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -721,7 +772,7 @@
   ]
  },
  {
-  "date": "2027-01-04",
+  "date": "2027-01-05",
   "slug": "keep-side-hustle-money-separate-5-rules",
   "product": "hustle",
   "badge": "Beginner tips",
@@ -736,7 +787,7 @@
   ]
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-06",
   "slug": "too-tired-for-your-habit-do-the-2-minute-version",
   "product": "goals",
   "badge": "2-minute rule",
@@ -751,7 +802,7 @@
   ]
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-06",
   "slug": "4-content-pillars-so-you-never-run-out-of-ideas",
   "product": "calendar",
   "badge": "Content plan",
@@ -766,7 +817,7 @@
   ]
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-06",
   "slug": "how-to-start-an-emergency-fund-on-a-small-income",
   "product": "budget",
   "badge": "Start small",
@@ -782,7 +833,7 @@
   ]
  },
  {
-  "date": "2027-01-06",
+  "date": "2027-01-07",
   "slug": "new-client-do-these-5-things-before-you-start-work",
   "product": "freelance",
   "badge": "5 steps",
@@ -797,7 +848,7 @@
   ]
  },
  {
-  "date": "2027-01-06",
+  "date": "2027-01-07",
   "slug": "turn-one-big-goal-into-4-small-quarters",
   "product": "goals",
   "badge": "Simple plan",
@@ -812,7 +863,7 @@
   ]
  },
  {
-  "date": "2027-01-06",
+  "date": "2027-01-07",
   "slug": "ai-prompt-to-plan-a-month-of-social-media-posts",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -827,7 +878,7 @@
   ]
  },
  {
-  "date": "2027-01-07",
+  "date": "2027-01-08",
   "slug": "6-small-costs-that-eat-your-side-hustle-profit",
   "product": "hustle",
   "badge": "Hidden costs",
@@ -843,7 +894,7 @@
   ]
  },
  {
-  "date": "2027-01-07",
+  "date": "2027-01-08",
   "slug": "never-miss-a-bill-again-a-simple-system",
   "product": "budget",
   "badge": "Bill system",
@@ -858,7 +909,7 @@
   ]
  },
  {
-  "date": "2027-01-07",
+  "date": "2027-01-08",
   "slug": "8-hooks-to-start-your-next-post",
   "product": "calendar",
   "badge": "Hook ideas",
@@ -876,7 +927,7 @@
   ]
  },
  {
-  "date": "2027-01-08",
+  "date": "2027-01-09",
   "slug": "10-questions-for-a-better-year",
   "product": "goals",
   "badge": "Reflection",
@@ -896,7 +947,7 @@
   ]
  },
  {
-  "date": "2027-01-08",
+  "date": "2027-01-09",
   "slug": "how-to-say-no-to-extra-free-work",
   "product": "freelance",
   "badge": "Polite reply",
@@ -911,7 +962,7 @@
   ]
  },
  {
-  "date": "2027-01-08",
+  "date": "2027-01-09",
   "slug": "no-spend-week-6-rules-to-try",
   "product": "budget",
   "badge": "No-spend week",
@@ -927,7 +978,7 @@
   ]
  },
  {
-  "date": "2027-01-09",
+  "date": "2027-01-10",
   "slug": "ai-prompt-to-write-a-short-sales-email",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -942,7 +993,7 @@
   ]
  },
  {
-  "date": "2027-01-09",
+  "date": "2027-01-10",
   "slug": "a-simple-morning-routine-in-20-minutes",
   "product": "goals",
   "badge": "Morning",
@@ -957,7 +1008,7 @@
   ]
  },
  {
-  "date": "2027-01-09",
+  "date": "2027-01-10",
   "slug": "which-of-your-products-really-makes-money",
   "product": "hustle",
   "badge": "Track this",
@@ -972,7 +1023,7 @@
   ]
  },
  {
-  "date": "2027-01-10",
+  "date": "2027-01-11",
   "slug": "pay-yourself-first-the-easiest-saving-habit",
   "product": "budget",
   "badge": "Pay yourself",
@@ -987,7 +1038,7 @@
   ]
  },
  {
-  "date": "2027-01-10",
+  "date": "2027-01-11",
   "slug": "turn-1-post-into-5-posts",
   "product": "calendar",
   "badge": "Reuse it",
@@ -1002,7 +1053,7 @@
   ]
  },
  {
-  "date": "2027-01-10",
+  "date": "2027-01-11",
   "slug": "8-things-every-freelance-invoice-needs",
   "product": "freelance",
   "badge": "Invoice help",
@@ -1020,7 +1071,7 @@
   ]
  },
  {
-  "date": "2027-01-11",
+  "date": "2027-01-12",
   "slug": "missed-your-habits-for-a-week-restart-like-this",
   "product": "goals",
   "badge": "Restart",
@@ -1036,7 +1087,7 @@
   ]
  },
  {
-  "date": "2027-01-11",
+  "date": "2027-01-12",
   "slug": "small-savings-challenge-for-beginners",
   "product": "budget",
   "badge": "10 weeks",
@@ -1052,7 +1103,7 @@
   ]
  },
  {
-  "date": "2027-01-11",
+  "date": "2027-01-12",
   "slug": "ai-prompt-to-find-your-first-10-customers",
   "product": "prompts",
   "badge": "Copy and paste",
@@ -1067,7 +1118,7 @@
   ]
  },
  {
-  "date": "2027-01-12",
+  "date": "2027-01-13",
   "slug": "set-side-hustle-goals-you-can-really-check",
   "product": "hustle",
   "badge": "Monthly goals",
@@ -1082,7 +1133,7 @@
   ]
  },
  {
-  "date": "2027-01-12",
+  "date": "2027-01-13",
   "slug": "how-often-should-a-small-business-post",
   "product": "calendar",
   "badge": "Rhythm",
@@ -1098,7 +1149,7 @@
   ]
  },
  {
-  "date": "2027-01-12",
+  "date": "2027-01-13",
   "slug": "5-parts-of-a-freelance-proposal-clients-say-yes-to",
   "product": "freelance",
   "badge": "Proposal",
@@ -1113,7 +1164,7 @@
   ]
  },
  {
-  "date": "2027-01-13",
+  "date": "2027-01-14",
   "slug": "is-your-side-hustle-worth-your-time",
   "product": "hustle",
   "badge": "Quick math",
@@ -1128,7 +1179,7 @@
   ]
  },
  {
-  "date": "2027-01-13",
+  "date": "2027-01-14",
   "slug": "declutter-one-small-spot-a-day-for-a-week",
   "product": "cleaning",
   "badge": "January reset",
@@ -1145,7 +1196,7 @@
   ]
  },
  {
-  "date": "2027-01-13",
+  "date": "2027-01-14",
   "slug": "what-to-do-after-a-job-interview",
   "product": "jobs",
   "badge": "After the interview",

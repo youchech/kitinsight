@@ -304,5 +304,32 @@
     "accent": "#FFD2B0",
     "line": "The Home Buying Planner is a 15-page printable (A4 and US Letter) with cost pages, a lender comparison, a home visit checklist, a page to compare three homes, an inspection page, an offer page, a timeline and a closing day checklist.",
     "tags": "#homebuyingtips #househunting #firsttimehomebuyer"
+  },
+  "familytree": {
+    "name": "Family Tree Workbook",
+    "url": "https://kitinsight.gumroad.com/l/family-tree-workbook",
+    "board": "home",
+    "color": "#46522A",
+    "accent": "#FFE0A3",
+    "line": "The Family Tree Workbook is a 17-page printable (A4 and US Letter) with a 4-generation family tree chart, person and family pages, 48 interview questions, a records and census guide, a research log, letter texts and a cousin chart.",
+    "tags": "#familytree #genealogy #familyhistory"
+  },
+  "bible": {
+    "name": "Bible Reading Plan",
+    "url": "https://kitinsight.gumroad.com/l/bible-reading-plan",
+    "board": "goals",
+    "color": "#2C3C6B",
+    "accent": "#FFDFA0",
+    "line": "The Bible Reading Plan is an 18-page printable (A4 and US Letter) with a 365-day plan for the whole Bible, the New Testament in 90 days, four short plans, a 66-book tracker, and week, study, prayer and group note pages.",
+    "tags": "#biblereadingplan #biblestudy #prayerjournal"
+  },
+  "language": {
+    "name": "Language Learning Planner",
+    "url": "https://kitinsight.gumroad.com/l/language-learning-planner",
+    "board": "goals",
+    "color": "#6E2456",
+    "accent": "#FFD3E6",
+    "line": "The Language Learning Planner is an 18-page printable (A4 and US Letter) with a 12-week plan, a week page, daily routines, 150 words and 50 sentences to translate, a word review table, grammar and verb pages and 40 speaking questions.",
+    "tags": "#languagelearning #learnalanguage #studyplanner"
   }
 }
